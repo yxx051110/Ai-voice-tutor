@@ -1,0 +1,4 @@
+espeak
+ffmpeg
+libasound2-dev
+portaudio19-dev
